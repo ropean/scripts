@@ -3,7 +3,7 @@
 > A curated collection of production-ready scripts for modern development workflows
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Documentation](https://img.shields.io/badge/docs-live-brightgreen.svg)](https://scripts.aceapp.dev/)
+[![Documentation](https://img.shields.io/badge/docs-live-brightgreen.svg)](https://scripts.ropean.org/)
 
 ## 📖 About
 
@@ -13,7 +13,7 @@ Practical, documented scripts that solve real-world development problems. Each s
 
 Browse the complete collection with syntax highlighting, search, and categorization:
 
-- 🚀 **Primary**: [scripts.aceapp.dev](https://scripts.aceapp.dev/)
+- 🚀 **Primary**: [scripts.ropean.org](https://scripts.ropean.org/)
 - ⚡ **Mirror**: Cloudflare Pages (faster global access)
 
 ## 📂 Scripts
@@ -226,7 +226,7 @@ scripts/
 
 | Target | Branch | URL |
 |--------|--------|-----|
-| GitHub Pages | `release` | [scripts.aceapp.dev](https://scripts.aceapp.dev/) |
+| GitHub Pages | `release` | [scripts.ropean.org](https://scripts.ropean.org/) |
 | Cloudflare Pages | `release` | Mirror (faster global CDN) |
 
 Both run automatically via GitHub Actions on push to `release`.

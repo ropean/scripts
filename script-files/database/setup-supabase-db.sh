@@ -22,7 +22,7 @@
 #   ./setup-supabase-db.sh
 #
 # @requires docker, bash 4.0+
-# @see https://scripts.aceapp.dev/database/setup-supabase-db
+# @see https://scripts.ropean.org/database/setup-supabase-db
 
 # Color definitions
 GREEN='\033[0;32m'

@@ -3,7 +3,7 @@
 @title Git Config Guide
 @description Interactive cross-platform Git configuration checker and setup wizard
 @version 1.0.0
-@see https://scripts.aceapp.dev
+@see https://scripts.ropean.org
 
 Checks and interactively updates global Git configuration across macOS, Linux,
 and Windows (Git Bash / WSL). Covers identity, credential helpers, line endings,

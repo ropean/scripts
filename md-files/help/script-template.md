@@ -29,7 +29,7 @@ All script files MUST include a standardized header comment block at the beginni
  * node script-name.js
  *
  * @requires dependency1, dependency2 (if any)
- * @see https://scripts.aceapp.dev (optional)
+ * @see https://scripts.ropean.org (optional)
  */
 ```
 
@@ -52,7 +52,7 @@ All script files MUST include a standardized header comment block at the beginni
 #   ./script-name.sh [options]
 #
 # @requires git, curl (if any)
-# @see https://scripts.aceapp.dev (optional)
+# @see https://scripts.ropean.org (optional)
 ```
 
 ### For Python Scripts (.py)
@@ -74,7 +74,7 @@ Usage example:
     python script-name.py [options]
 
 @requires requests, pandas (if any)
-@see https://scripts.aceapp.dev (optional)
+@see https://scripts.ropean.org (optional)
 """
 ```
 
